@@ -41,8 +41,8 @@
       <button class="message-nav-button next-message" id="nextMessage" aria-label="Berikutnya">&#10095;</button>
     `;
 
-    if (typeof smpn6tpi !== 'undefined' && typeof smpn6tpi.initMessageCarousel === 'function') {
-      smpn6tpi.initMessageCarousel();
+    if (typeof sman1telukbintan !== 'undefined' && typeof sman1telukbintan.initMessageCarousel === 'function') {
+      sman1telukbintan.initMessageCarousel();
     }
   };
 })();

@@ -1,6 +1,6 @@
-const smpn6tpi = {
+const sman1telukbintan = {
   config: {
-    mainStyleId: 'smpn6tpi-main-css',
+    mainStyleId: 'sman1telukbintan-main-css',
     cssContent: `
 :root {
     --primary-color: #00448A;
@@ -50,7 +50,6 @@ header {
 .logo img {
     height: 70px;
     padding: 2px;
-    background-image: radial-gradient(circle, white 25%, transparent 75%);
 }
 .logo h1 {
     font-size: 1.6em;
@@ -971,4 +970,4 @@ th, td {
   }
 };
 
-document.addEventListener('DOMContentLoaded', () => smpn6tpi.init());
+document.addEventListener('DOMContentLoaded', () => sman1telukbintan.init());

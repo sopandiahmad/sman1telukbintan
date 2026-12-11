@@ -1,1 +1,1 @@
-# smpn6tpi.sch.id
+# sman1telukbintan.sch.id

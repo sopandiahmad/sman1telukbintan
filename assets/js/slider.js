@@ -52,7 +52,7 @@
       const postUrl = altLink ? altLink.href : '#';
       const postTitle = entry.title ? entry.title.$t : 'Tanpa Judul';
 
-      let imageUrl = 'https://placehold.co/1200x600/00448a/ffffff?text=SMPN+6';
+      let imageUrl = 'https://placehold.co/1200x600/00448a/ffffff?text=SMAN1TB';
 
       if (entry.media$thumbnail) {
         imageUrl = entry.media$thumbnail.url.replace(/\/s\d+(-c)?\/?/, '/s1600/');
@@ -103,8 +103,8 @@
     window.addEventListener('load', autoFitTitles);
     window.addEventListener('resize', autoFitTitles);
 
-    if (typeof smpn6tpi !== 'undefined' && typeof smpn6tpi.initMainSlider === 'function') {
-      smpn6tpi.initMainSlider();
+    if (typeof sman1telukbintan !== 'undefined' && typeof sman1telukbintan.initMainSlider === 'function') {
+      sman1telukbintan.initMainSlider();
     }
   };
 })();
