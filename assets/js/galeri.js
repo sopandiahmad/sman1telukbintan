@@ -153,4 +153,8 @@
       });
     });
   }
+
+  var script = document.createElement('script');
+  script.src = '/feeds/posts/default/-/_galeri?alt=json-in-script&max-results=10&callback=showGaleri';
+  document.body.appendChild(script);
 })();

@@ -139,8 +139,8 @@ class KelulusanChecker {
             let html = '';
             data.forEach(item => {
                 html += `
-                    <div class="search-item" onclick="kelulusanApp.selectStudent('${item.nisn}', '${item.nama.replace(/'/g, "\\'")}', '${item.kelas}')">
-                        ${item.kelas} - ${item.nama}
+                    <div class="search-item" onclick="kelulusanApp.selectStudent('${item.nisn}', '${item.nama.replace(/'/g, "\\'")}')">
+                        ${item.nama}
                     </div>
                 `;
             });
@@ -152,8 +152,8 @@ class KelulusanChecker {
         }
     }
 
-    selectStudent(nisn, nama, kelas) {
-        document.getElementById('input-search-nama').value = kelas + ' - ' + nama;
+    selectStudent(nisn, nama) {
+        document.getElementById('input-search-nama').value = nama;
         document.getElementById('input-nisn').value = nisn;
         document.getElementById('search-results-dropdown').style.display = 'none';
 
@@ -205,10 +205,6 @@ class KelulusanChecker {
                         <span class="status-label">Nama</span>
                         <span class="status-value">${data.nama}</span>
                     </div>
-                    <div class="status-item">
-                        <span class="status-label">Kelas</span>
-                        <span class="status-value">${data.kelas}</span>
-                    </div>
                     <div class="status-item" style="grid-column: 1 / -1;">
                         <span class="status-label">Status Kelulusan</span>
                         <span class="status-badge badge-lulus">LULUS</span>
@@ -226,10 +222,6 @@ class KelulusanChecker {
                     <div class="status-item">
                         <span class="status-label">Nama Murid</span>
                         <span class="status-value">${data.nama}</span>
-                    </div>
-                    <div class="status-item">
-                        <span class="status-label">Kelas</span>
-                        <span class="status-value">${data.kelas}</span>
                     </div>
                     <div class="status-item" style="grid-column: 1 / -1;">
                         <span class="status-label">Status Kelulusan</span>

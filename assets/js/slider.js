@@ -107,4 +107,8 @@
       sman1telukbintan.initMainSlider();
     }
   };
+
+  var script = document.createElement('script');
+  script.src = '/feeds/posts/default/-/_slider?alt=json-in-script&max-results=5&callback=showRandomSliderPosts';
+  document.body.appendChild(script);
 })();

@@ -1,0 +1,24 @@
+<b:widget id='PopularPosts1' locked='false' title='Popular Posts' type='PopularPosts' version='1'>
+    <b:widget-settings>
+      <b:widget-setting name='numItemsToShow'>10</b:widget-setting>
+      <b:widget-setting name='showThumbnails'>false</b:widget-setting>
+      <b:widget-setting name='showSnippets'>false</b:widget-setting>
+      <b:widget-setting name='timeRange'>ALL_TIME</b:widget-setting>
+    </b:widget-settings>
+    <b:includable id='main'>
+        <h3 class='title'>Sering Dikunjungi</h3>
+            <b:if cond='data:posts'>
+                <ul class='popular-posts-list'>
+                    <b:loop values='data:posts' var='post'>
+                        <li>
+                            <a expr:href='data:post.href'>
+                                <data:post.title/>
+                            </a>
+                        </li>
+                    </b:loop>
+                </ul>
+            <b:else/>
+                <p>Tidak ada postingan populer saat ini.</p>
+            </b:if>
+    </b:includable>
+  </b:widget>

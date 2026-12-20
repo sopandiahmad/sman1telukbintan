@@ -115,4 +115,8 @@
       ${paginationHtml}
     `;
   };
+
+  var script = document.createElement('script');
+  script.src = '/feeds/posts/default?alt=json-in-script&max-results=5&callback=showRecentPosts';
+  document.body.appendChild(script);
 })();

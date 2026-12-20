@@ -45,4 +45,8 @@
       sman1telukbintan.initMessageCarousel();
     }
   };
+
+  var script = document.createElement('script');
+  script.src = '/feeds/posts/default/-/Pengumuman?alt=json-in-script&max-results=3&callback=showSpecialMessages';
+  document.body.appendChild(script);
 })();

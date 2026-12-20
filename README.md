@@ -1,1 +1,0 @@
-# sman1telukbintan.sch.id
